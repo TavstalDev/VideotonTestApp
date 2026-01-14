@@ -1,6 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
+	<RootNamespace>Tavstal.VideotonTestApp</RootNamespace>
     <OutputType>WinExe</OutputType>
     <TargetFramework>net10.0-windows</TargetFramework>
     <Nullable>enable</Nullable>
@@ -15,6 +16,7 @@
   <ItemGroup>
     <Reference Include="GetID">
       <HintPath>Libraries\GetID.dll</HintPath>
+      <Private>False</Private>
     </Reference>
   </ItemGroup>
 
